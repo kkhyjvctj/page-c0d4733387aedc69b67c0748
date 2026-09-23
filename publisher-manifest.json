@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "dfaef9ebc652474819697dba",
+  "owner": "kkhyjvctj",
+  "repo": "page-c0d4733387aedc69b67c0748",
+  "title": "icola",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c0d4733387aedc69b67c0748",
+      "a": "icola",
+      "b": "2027最新官网",
+      "entity": "icola",
+      "brand": "icola",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2930da3792aa76a964e9df59d42fd6c63244b7a1f79d7b8b9f891eda12423c3e",
+      "content": {
+        "primary_entity": "icola",
+        "keyword1": "icola",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，手机、电脑与路由器各有对应配置方式，订阅导入后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备挑选客户端",
+          "AI_CLOSING_TEXT": "选好套餐，下载对应客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置 icola",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付从 ¥15 起，年付最低 ¥150。流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，旗舰版含 IPLC 专线游戏加速与 7x24 优先工单，团队版支持企业定制路由和专属客户经理。选套餐先看设备数量与每月流量，再按客户端文档导入订阅。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度快速定位。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合 1 到 3 台设备，每月 100GB；旗舰版支持 5 台设备与全节点流媒体解锁。",
+          "AI_FEATURE_TEXT_2": "团队版开放 20 台设备，每月 1000GB，VIP 高带宽节点适合多人共享与企业场景。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "套餐档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确定服务档位，再核对设备适配要求，最后依客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "icola 面向海外网络加速场景，提供三档订阅与多平台客户端。按设备数量和每月流量选套餐，再依客户端文档导入订阅，即可在手机、电脑或路由器上使用。",
+          "AI_HERO_SUBTITLE": "海外加速，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐，月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "年付低至 ¥150，更省",
+          "AI_HIGHLIGHT_3": "手机电脑路由器均可配置",
+          "AI_PLANS_INTRO": "基础版 3 台设备每月 100GB；旗舰版 5 台设备每月 300GB 并含 IPLC 专线；团队版 20 台设备每月 1000GB。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "参照设备数量与每月流量，在基础版、旗舰版、团队版中确定一档订阅。",
+          "AI_STEP_TEXT_2": "查看所使用的手机、电脑或路由器是否满足对应客户端的适配要求。",
+          "AI_STEP_TEXT_3": "打开对应客户端，按文档导入订阅信息，完成后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "icola 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版流量适合个人日常浏览与轻量视频，旗舰版提供更多流量和设备数，并针对流媒体和游戏做了线路优化。团队版面向多设备并发场景，可与企业路由配置配合使用。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。如果家中手机、电脑、平板同时在线，建议至少选择旗舰版，避免频繁切换设备。",
+          "AI_FAQ_ANSWER_3": "按年付比按月付更划算。基础版按年付 150 元，旗舰版按年付 350 元，团队版按年付 850 元。长期使用建议直接选择年付方案。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中添加订阅链接或手动导入节点配置，保存后选择节点连接即可。不同客户端操作略有差异，请参考对应客户端的使用说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟要求较高的在线游戏。基础版提供普通线路节点池，团队版提供 VIP 高带宽节点，可按实际用途选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版在流量与场景上有什么区别？",
+          "AI_FAQ_QUESTION_2": "套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "按年付和按月付价格差多少？",
+          "AI_FAQ_QUESTION_4": "订阅链接导入客户端后怎么开始使用？",
+          "AI_FAQ_QUESTION_5": "玩游戏选哪个套餐延迟更低？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "honganjiasu.com",
+    "host": "honganjiasu.com"
+  },
+  "file_hashes": {
+    "index.html": "416e56951b685bc98972e2e8fa2f2d23bbaeeb485043d31f945070c6bfdcb56b",
+    "sitemap.xml": "28aefa75cfab29f91bbd07a82a64ac6f4fde1d5e14b591a6f40dc5c84af7719a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "54aa5f55608a9c324ad471fafffe025e0848ea1f4d9865143f5cc2b39f850730",
+    "robots.txt": "c37c3878e82432f2b9dca027e78fb51422b323f534b34e4c61b71abc5a6e436a",
+    "49b17d50c9bb25cbd193e52772fff275.txt": "7a3d145692c5eae5bf8f8d96e00dff33724603d70967aaaa01f46bd9e64cf1f2"
+  },
+  "revision": "104677c342310cca4d316b7d9549a672e92fee285f4e1a94a6e7f928e3364ca8"
+}
